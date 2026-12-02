@@ -105,8 +105,8 @@ https://data.mendeley.com/datasets/rscbjbr9sj/2
 Kaggle dataset:
 
 https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+The dataset is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). The original project author confirmed that the six bundled sample X-ray images originate from this dataset; redistribution requires preservation of the dataset attribution and CC BY 4.0 license information.
 
-Reported source dataset license: Creative Commons Attribution 4.0 International (CC BY 4.0). The exact provenance and redistribution permissions of the bundled samples and derived figures remain to be verified.
 
 https://creativecommons.org/licenses/by/4.0/
 
