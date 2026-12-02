@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Dataset & archives
+data/
+chest_xray/
+samples/
+*.zip
+kaggle.json
+
+# Trained model files
+*.keras
+*.h5
+
+# Generated outputs
+outputs/
